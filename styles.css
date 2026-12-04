@@ -2211,3 +2211,6 @@ html:lang(ja) .sw-site, html:lang(zh) .sw-site { font-synthesis:weight small-cap
 @media (max-width:760px) {
   html:lang(es) .sw-site .sw-screen-picker button, html:lang(ja) .sw-site .sw-screen-picker button { flex:1 1 auto; }
 }
+/* Japanese body text follows the strict line-break rule too, as the headings already do (2026-12-04): no line starts with
+   ー or a small kana such as ョ, which a Japanese reader sees as careless typesetting ("コピ / ーする"). */
+html:lang(ja) .sw-site { line-break:strict; }
