@@ -2112,6 +2112,10 @@ html[data-theme=dark] .sw-also .sw-also-list li { --tc:var(--cn); }
 .sw-also .sw-also-list li:nth-child(7) { --c:#8C7BC7; --ci:#6f6198; --cn:#9180c9; --i:6; }
 .sw-also .sw-also-list li:nth-child(8) { --c:#E0A27C; --ci:#a45627; --cn:#E0A27C; --i:7; } /* apricot (1.2, Nov 20) */
 .sw-also .sw-also-list li:nth-child(9) { --c:#A2A148; --ci:#6f6e31; --cn:#A2A148; --i:8; } /* olive */
+.sw-also .sw-also-list li:nth-child(10) { --c:#C8757B; --ci:#b44850; --cn:#C8757B; --i:9; } /* rose (1.2.2, Dec 4) */
+.sw-also .sw-also-list li:nth-child(11) { --c:#8E6351; --ci:#8c6250; --cn:#ab7e6b; --i:10; } /* cocoa */
+.sw-also .sw-also-list li:nth-child(12) { --c:#6FB3D2; --ci:#2e7392; --cn:#6FB3D2; --i:11; } /* sky */
+.sw-also .sw-also-list li:nth-child(13) { --c:#4F8A63; --ci:#437654; --cn:#55956b; --i:12; } /* forest */
 .sw-also .sw-also-list li::before { content:""; position:absolute; left:-48px; top:calc(.86em - 3.5px); width:30px; height:7px; border-radius:4px; background:var(--c); transform-origin:left center; }
 .sw-also .sw-also-list b, .sw-also .sw-also-list a { color:var(--tc); font-weight:500; }
 .sw-also .sw-also-list a { text-decoration-color:color-mix(in srgb, var(--c) 50%, transparent); text-decoration-thickness:1.5px; }
@@ -2206,10 +2210,11 @@ html:lang(ja) .sw-site, html:lang(zh) .sw-site { font-synthesis:weight small-cap
   html:lang(ja) .sw-site .sw-screen-picker button { padding-inline:clamp(6px, 4vw - 24px, 17px); }
   html:lang(zh) .sw-site .sw-screen-picker button { padding-inline:clamp(6px, 4vw - 19px, 17px); }
 }
-/* On phones the Spanish and Japanese labels vary more in length, so equal-width tabs left a mid-length one touching its
-   neighbour; there each tab gets its label's width plus an even share of the spare room. */
+/* On phones each tab gets its label's width plus an even share of the spare room, so no label touches its neighbour or
+   the selected pill (Spanish and Japanese from Dec 4; every language with the Creator names, whose "Creators" sat 2.6 px
+   from the pill at 360 px in equal-width tabs). */
 @media (max-width:760px) {
-  html:lang(es) .sw-site .sw-screen-picker button, html:lang(ja) .sw-site .sw-screen-picker button { flex:1 1 auto; }
+  .sw-site .sw-screen-picker button { flex:1 1 auto; }
 }
 /* Japanese body text follows the strict line-break rule too, as the headings already do (2026-12-04): no line starts with
    ー or a small kana such as ョ, which a Japanese reader sees as careless typesetting ("コピ / ーする"). */
