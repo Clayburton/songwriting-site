@@ -2194,3 +2194,15 @@ html:lang(ja) .sw-site, html:lang(zh) .sw-site { font-synthesis:weight small-cap
    card, under what Unlimited gives you, full width in the page's own coral. Hidden until its date (app.js). */
 .sw-site .sw-free-month { display:flex; width:100%; margin:6px 0 24px; padding:16px 20px; font-size:14px; letter-spacing:.01em; }
 .sw-site .sw-free-month[hidden] { display:none; }
+
+/* SCREEN TABS (2026-12-04): a tab's label never breaks. Before this, the Japanese and Chinese tabs stacked one character
+   per line at tablet widths and Spanish "En vivo" went onto two lines; the new Japanese クリエイター would wrap on phones.
+   On phones the tabs keep equal widths until a label needs more, and only that tab grows. Between 761 and 1100 px the Spanish,
+   Japanese and Chinese hero column is narrower than the row, so their tabs lose a little side padding, just enough to
+   fit (measured by tools/measure-screen-tabs.mjs, checked by tools/check-screen-tabs.mjs). English is unchanged. */
+.sw-site .sw-screen-picker button { white-space:nowrap; }
+@media (min-width:761px) and (max-width:1100px) {
+  html:lang(es) .sw-site .sw-screen-picker button { padding-inline:15px; }
+  html:lang(ja) .sw-site .sw-screen-picker button { padding-inline:clamp(6px, 4vw - 24px, 17px); }
+  html:lang(zh) .sw-site .sw-screen-picker button { padding-inline:clamp(6px, 4vw - 19px, 17px); }
+}
