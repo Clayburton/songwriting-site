@@ -2206,3 +2206,8 @@ html:lang(ja) .sw-site, html:lang(zh) .sw-site { font-synthesis:weight small-cap
   html:lang(ja) .sw-site .sw-screen-picker button { padding-inline:clamp(6px, 4vw - 24px, 17px); }
   html:lang(zh) .sw-site .sw-screen-picker button { padding-inline:clamp(6px, 4vw - 19px, 17px); }
 }
+/* On phones the Spanish and Japanese labels vary more in length, so equal-width tabs left a mid-length one touching its
+   neighbour; there each tab gets its label's width plus an even share of the spare room. */
+@media (max-width:760px) {
+  html:lang(es) .sw-site .sw-screen-picker button, html:lang(ja) .sw-site .sw-screen-picker button { flex:1 1 auto; }
+}
