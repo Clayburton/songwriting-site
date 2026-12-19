@@ -1796,9 +1796,10 @@ body.embedded { padding-top: 0; }
 .sw-nav .sw-brand small { display:inline; margin:0 0 0 .55em; font-size:13px; }
 .sw-nav-links { font-size:15px; font-weight:700; gap:28px; }
 .sw-nav .sw-pill { border-radius:999px; padding:.7em 1.2em; font-size:14px; gap:0; }
-/* embedded: breathing room under clayandkelsy.com's global menu */
-body.embedded .sw-hero { padding-top:92px; }
-@media (max-width:640px) { body.embedded .sw-hero { padding-top:64px; } }
+/* embedded: breathing room under clayandkelsy.com's global menu (its header is laid over the frame: 70 px tall on
+   phones, 81 px on computers). Same clearance as Wren's synth and DEM-Osc pages (Wren h-20261219-4a5d, Dec 19). */
+body.embedded .sw-hero { padding-top:97px; }
+@media (max-width:640px) { body.embedded .sw-hero { padding-top:88px; } }
 
 
 /* ============================================================
