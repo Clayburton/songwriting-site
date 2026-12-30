@@ -175,7 +175,7 @@ $('#sw-night-switch').addEventListener('click', toggleTheme);
 
 /* PRICING -------------------------------------------------------------------- */
 const plans = {
-  year:  ['$29.99', 'a year',  'About $2.50 a month, billed annually.'].map(tr),
+  year:  ['$29.99', 'a year',  'New subscribers get 7 days free, then about $2.50 a month, billed annually.'].map(tr),
   month: ['$7.99',  'a month', 'Billed monthly. Cancel anytime.'].map(tr),
   life:  ['$79.99', 'once',    'One payment. No subscription.'].map(tr)
 };
