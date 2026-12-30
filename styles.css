@@ -2055,10 +2055,10 @@ html[data-theme=dark] .sw-together-light, html:not([data-theme=dark]) .sw-togeth
 @supports (width:1cqw) {
   .sw-together-phone { container-type:inline-size; }
   .sw-chip-lens { display:block; position:absolute; z-index:3; left:4.21cqw; top:45.78cqw; width:90cqw; height:13.5cqw; border-radius:999px;
-    background:url("assets/shared-song-light.webp?v=20261018") -53.42cqw -94.31cqw / 200cqw 433.73cqw no-repeat;
+    background:url("assets/shared-song-light.webp?v=20261230") -53.42cqw -94.31cqw / 200cqw 433.73cqw no-repeat;
     box-shadow:0 0 0 1px var(--sw-line), 0 0 0 4px var(--sw-paper), 0 0 0 5px var(--sw-line), 0 14px 28px -10px var(--sw-shadow);
     transition:opacity .6s 1.7s, transform .7s cubic-bezier(.2,.8,.2,1.15) 1.7s; }
-  html[data-theme=dark] .sw-chip-lens { background-image:url("assets/shared-song-dark.webp?v=20261018"); }
+  html[data-theme=dark] .sw-chip-lens { background-image:url("assets/shared-song-dark.webp?v=20261230"); }
   .sw-together.is-armed .sw-chip-lens { opacity:0; transform:scale(.9); }
   .sw-together.is-armed.is-in .sw-chip-lens { opacity:1; transform:none; }
 }

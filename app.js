@@ -128,12 +128,12 @@ $$('a[href*="notify.html"]').forEach(a => a.addEventListener('click', e => {
    stack layers, write the lyrics, set the chords, perform. Screens are warmed
    quietly after load (current theme only) and the other theme's set is warmed
    when the theme flips, so a tap never paints a blank screen. */
-const V = '?v=20261013b';
+const V = '?v=20261230';
 let screen = 'lyrics';
 const screens = {
   record:  ['record-light.webp', 'record-dark.webp', 'The real New Recording screen: Velvet Night set to 76 BPM in 6/8, four bars, ready to record'],
   layers:  ['13-stack-layers.webp', 'D6-stack-vocals-dark.webp', 'The real app showing five layers, two made with the Creators and three recorded, each with its own waveform and controls'],
-  helper:  ['helper-light.webp', 'helper-dark.webp', 'The real Chord Creator: G, Em, C and D in G major on Tine Piano, with rhythms to choose from and a Vary button'],
+  helper:  ['helper-light.webp', 'helper-dark.webp', 'The real Chord Creator: G, Em, C and D in G major on Tine Piano, with rhythms to choose from and an Add bass button'],
   lyrics:  ['recording-lyrics-light.webp', 'recording-lyrics-dark.webp', 'The real lyric editor with chords above words and rhymes colored by sound'],
   chords:  ['chords-light.webp', 'chords-dark.webp', 'The real chord picker: G over the first word, Falling, with a Letter or Roman switch, the Chord Creator chords, and the root, quality and extension keys'],
   perform: ['perform-light.webp', 'perform-dark.webp', 'The real Perform screen with large lyrics and chords for hands-free singing']
